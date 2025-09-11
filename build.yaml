@@ -19,5 +19,9 @@
 #
 ---
 include:
+  #- board: nice_nano_v2
+  #  shield: cornehbn
   - board: nice_nano_v2
-    shield: two_percent_milk
+    shield: cornehbn_left nice_oled
+  - board: nice_nano_v2
+    shield: cornehbn_right nice_oled
