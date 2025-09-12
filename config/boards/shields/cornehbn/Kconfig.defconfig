@@ -1,5 +1,22 @@
-if SHIELD_CORNEHBN
+#if SHIELD_CORNEHBN
+
+#config ZMK_KEYBOARD_NAME
+#  default "cornehbn"
+#endif
+
+if SHIELD_CORNE_CENTRAL_DONGLE || SHIELD_CORNE_CENTRAL_LEFT
 
 config ZMK_KEYBOARD_NAME
-  default "cornehbn"
+    default "cornehbn"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_CORNE_CENTRAL_DONGLE || SHIELD_CORNE_CENTRAL_LEFT || SHIELD_CORNE_PERIPHERAL_LEFT || SHIELD_CORNE_PERIPHERAL_RIGHT
+
+config ZMK_SPLIT
+    default y
+
 endif
